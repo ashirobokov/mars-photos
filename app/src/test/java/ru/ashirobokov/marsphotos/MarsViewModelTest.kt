@@ -21,9 +21,6 @@ class MarsViewModelTest {
                 marsPhotosRepository = FakeNetworkMarsPhotosRepository()
             )
             assertEquals(
-                /** TODO possibly change data type
-                 *
-                 */
                 MarsUiState.Success(FakeDataSource.photosList), marsViewModel.marsUiState
             )
         }
